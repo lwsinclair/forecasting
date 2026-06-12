@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_arima_std_departures",
+  "source_file": "BasicSASForecasting.sas",
+  "source_blob_sha": "",
+  "source_commit": "851723faaa4acb4e7e2dfb0c23b0a03b7efed4ab",
+  "tier": "real_data",
+  "notes": "PROC ARIMA seasonal model for Short-Term Departures. TSWORK.ARRDEP replaced with generated mock monthly data (427 obs, Jan 1976-Jul 2011) matching the column shape and time span. ARIMA(p=3, q=(1)(12)) model from original script lines 57-61. ODS RTF output removed; PROC PRINT/PROC MEANS added for testable listing output."
+}

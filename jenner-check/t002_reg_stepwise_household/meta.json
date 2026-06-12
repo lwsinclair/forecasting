@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_reg_stepwise_household",
+  "source_file": "BasicSASForecasting.sas",
+  "source_blob_sha": "",
+  "source_commit": "851723faaa4acb4e7e2dfb0c23b0a03b7efed4ab",
+  "tier": "real_data",
+  "notes": "PROC REG stepwise selection on log-transformed household retail turnover with monthly dummy variables. TSWORK.HOUSEHOLD replaced with generated mock data (100 obs Mar 1982–Jun 1990) matching column shape and trend/seasonal pattern. ARIMA output dataset (used as source for reg_input in original) replaced with direct household data step. ODS RTF output removed; PROC PRINT/PROC MEANS added for testable listing."
+}

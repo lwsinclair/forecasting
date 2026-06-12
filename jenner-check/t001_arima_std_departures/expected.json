@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T02:36:00Z",
+  "_captured_run_id": "r_019eb9af6011770192d6459865542cff",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC ARIMA completed. 1 model(s) estimated.",
+    "NOTE: Wrote arrdep_arima (100 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

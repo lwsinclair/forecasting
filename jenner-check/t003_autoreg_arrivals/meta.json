@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_autoreg_arrivals",
+  "source_file": "BasicSASForecasting.sas",
+  "source_blob_sha": "",
+  "source_commit": "851723faaa4acb4e7e2dfb0c23b0a03b7efed4ab",
+  "tier": "real_data",
+  "notes": "PROC AUTOREG dynamic regression: log Short-Term Arrivals predicted by lagged log Short-Term Departures at lags 1, 3, 4 with autoregressive error correction at lags 1, 4, 12. TSWORK.ARRDEP replaced with generated mock monthly data (100 obs). Original script lines 402-405."
+}

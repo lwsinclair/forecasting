@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T02:40:00Z",
+  "_captured_run_id": "r_019eb9b0c6d27152bed1aabdb71a2303",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: Output dataset regression written.",
+    "NOTE: OUTEST dataset est written with 1 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

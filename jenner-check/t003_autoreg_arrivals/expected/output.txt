@@ -1,0 +1,94 @@
+
+                     The AUTOREG Procedure
+
+                     Dependent Variable   Log e of STA
+
+
+                        Parameter Estimates
+
+
+          Variable      Estimate    Std Error   t Value   Pr > |t|
+
+          --------------------------------------------------------
+
+          Intercept       -0.105450   0.038889     -2.71    0.0080
+
+          LOG_STD          1.062090   0.026346     40.31    0.0000
+
+          LOG_STDLAG1     -0.002700   0.039792     -0.07    0.9460
+
+          LOG_STDLAG3     -0.059286   0.039560     -1.50    0.1374
+
+          LOG_STDLAG4      0.009228   0.026414      0.35    0.7276
+
+
+
+                        GARCH Estimates
+
+
+          Variable      Estimate    Std Error   t Value   Pr > |t|
+
+          --------------------------------------------------------
+
+
+
+              Estimates of Autoregressive Parameters
+
+
+                          Standard
+
+          Lag   Coefficient      Error    t Value
+
+          ------------------------------------------
+
+            1     -0.822202   0.100949      -8.14
+
+            4      0.368948   0.131273       2.81
+
+           12      0.147262   0.100949       1.46
+
+
+
+                        Fit Statistics
+
+
+          SSE                  0.001671
+
+          MSE                  0.000018
+
+          AIC               -740.980188
+
+          SBC               -694.821920
+
+          Log Likelihood     388.490094
+
+          Durbin-Watson        0.299251
+
+
+
+AUTOREG Fitted Values and Residuals (first 10 obs)
+
+  Obs     DATE       LOG_STA  AUTOREG_PRED     AUTREG_RES
+    1  01/1976  5.4595855141             .              .
+    2  02/1976  5.5333894887             .              .
+    3  03/1976  5.5451774445             .              .
+    4  04/1976  5.4971682253             .              .
+    5  05/1976  5.4026773819  5.3945314527   0.0081459292
+    6  06/1976  5.2781146592   5.275974334   0.0021403252
+    7  07/1976  5.1474944768  5.1374953348    0.009999142
+    8  08/1976  5.0304379214  5.0258872406   0.0045506808
+    9  09/1976  4.9767337424  4.9768153601  -0.0000816177
+   10  10/1976  4.9972122738  4.9987388871  -0.0015266133
+
+... 90 more observations (showing 10 of 100)
+
+AUTOREG Residual Summary
+
+                                                                                                                      The MEANS Procedure
+
+ Variable          N           Mean        Std Dev
+ -------------------------------------------------
+ AUTREG_RES       96      0.0001005      0.0042640
+ -------------------------------------------------
+
+

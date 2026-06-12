@@ -1,0 +1,23 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 150.
+NOTE: Option LINESIZE changed to 256.
+NOTE: DATA new2_arrdep
+
+
+NOTE: Wrote new2_arrdep (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC AUTOREG data=new2_arrdep
+
+NOTE: Using Python (arch package) for AUTOREG estimation
+NOTE: R cross-validation renderer available
+NOTE: PROC PRINT data=autoregression
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+
